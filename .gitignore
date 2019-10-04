@@ -6,4 +6,6 @@ media/
 apns/
 bk/
 credentials.json
-db.sqlite3
+*.sqlite3
+config.bat
+node_modules
