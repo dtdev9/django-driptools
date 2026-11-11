@@ -7,3 +7,5 @@ apns/
 bk/
 credentials.json
 *.sqlite3
+config.bat
+node_modules
